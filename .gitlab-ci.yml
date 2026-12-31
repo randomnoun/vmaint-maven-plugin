@@ -1,0 +1,6 @@
+# GitLab CI for vmaint-maven-plugin
+
+include:
+  - project: 'randomnoun/randomnoun-gitlab-ci-template'
+    ref: main
+    file: '/java/.gitlab-ci-template.yml'
